@@ -1,0 +1,13 @@
+.attendance-hero {
+    min-height: 70vh;
+    background-image: linear-gradient(rgba(181, 105, 141, 0.25), rgba(80, 40, 51, 0.7)), url(../image/twilight-city-festival-concert.png);
+    background-size: cover;
+    background-position: center bottom;
+    text-align: center;
+    padding-block: 40vh 2vh;
+}
+.attendance-hero h2 {
+    color: white;
+    font-size: 4rem;
+    text-shadow: 2px 2px 10px rgba(80, 40, 51, 0.8);
+}
