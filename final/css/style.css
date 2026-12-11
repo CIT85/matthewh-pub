@@ -139,16 +139,16 @@ main li::marker {
 /* Subpage hero: a short, tinted band so the content starts higher on the page */
 .hero-compact {
   background-image:
-    linear-gradient(to right, rgba(72, 34, 11, 0.9), rgba(160, 82, 45, 0.45)),
-    url("../img/golden-hour-mission-town-panorama.webp");
+    linear-gradient(to right, rgba(72, 34, 11, 0.9), rgba(72, 34, 11, 0.1)),
+    url("../img/mission-of-music-at-golden-hour.webp");
   background-size: cover;
-  background-position: center 30%;
+  background-position: 60% 35%;
   background-repeat: no-repeat;
   padding-block: 2rem;
   border-bottom: 6px solid #D9A441;
 
   @media (width > 700px) {
-    padding-block: 3.5rem;
+    padding-block: 5rem;
   }
 }
 
