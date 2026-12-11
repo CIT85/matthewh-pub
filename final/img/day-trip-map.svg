@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="'Trebuchet MS', Arial, Helvetica, sans-serif">
+  <!-- Land and Monterey Bay -->
+  <rect width="800" height="520" fill="#F7F1E3"/>
+  <path d="M0,110 L120,150 Q180,265 120,380 L80,415 L0,440 Z" fill="#b9d6de"/>
+  <text x="18" y="270" font-size="17" font-style="italic" fill="#2f5d6b">Monterey Bay</text>
+
+  <!-- North arrow -->
+  <path d="M740,70 L740,30 M730,42 L740,28 L750,42" fill="none" stroke="#3B2A20" stroke-width="3"/>
+  <text x="740" y="92" font-size="18" font-weight="bold" text-anchor="middle" fill="#3B2A20">N</text>
+
+  <!-- Routes from town -->
+  <g stroke="#A0522D" stroke-width="3" stroke-dasharray="8 6" fill="none">
+    <line x1="400" y1="220" x2="360" y2="60"/>
+    <line x1="400" y1="220" x2="580" y2="235"/>
+    <line x1="400" y1="220" x2="400" y2="330"/>
+    <line x1="400" y1="220" x2="650" y2="440"/>
+    <line x1="400" y1="220" x2="150" y2="255"/>
+    <line x1="400" y1="220" x2="105" y2="400"/>
+  </g>
+
+  <!-- Destinations -->
+  <g fill="#D9A441" stroke="#3B2A20" stroke-width="2">
+    <circle cx="360" cy="60" r="9"/>
+    <circle cx="580" cy="235" r="9"/>
+    <circle cx="400" cy="330" r="9"/>
+    <circle cx="650" cy="440" r="9"/>
+    <circle cx="150" cy="255" r="9"/>
+    <circle cx="105" cy="400" r="9"/>
+  </g>
+
+  <!-- Home base -->
+  <circle cx="400" cy="220" r="13" fill="#A0522D" stroke="#3B2A20" stroke-width="2"/>
+  <text x="420" y="200" font-size="20" font-weight="bold" fill="#3B2A20">San Juan Bautista</text>
+
+  <!-- Labels -->
+  <g fill="#3B2A20" font-size="18">
+    <text x="378" y="58" font-weight="bold">Gilroy</text>
+    <text x="378" y="80" font-size="16">about 20 min</text>
+
+    <text x="598" y="233" font-weight="bold">Hollister</text>
+    <text x="598" y="255" font-size="16">about 15 min</text>
+
+    <text x="382" y="328" font-weight="bold" text-anchor="end">Fremont Peak</text>
+    <text x="382" y="350" font-size="16" text-anchor="end">about 25 min</text>
+
+    <text x="650" y="476" font-weight="bold" text-anchor="middle">Pinnacles National Park</text>
+    <text x="650" y="498" font-size="16" text-anchor="middle">about 1 hour</text>
+
+    <text x="162" y="204" font-weight="bold">Moss Landing</text>
+    <text x="162" y="226" font-size="16">about 30 min</text>
+
+    <text x="123" y="412" font-weight="bold">Monterey</text>
+    <text x="123" y="434" font-size="16">about 50 min</text>
+  </g>
+</svg>

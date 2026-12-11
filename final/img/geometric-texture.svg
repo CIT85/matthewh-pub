@@ -1,0 +1,15 @@
+<!-- WEEK 7 / STEP 2: AI-generated texture.
+     Prompt: "A subtle, light-grey abstract geometric texture with low contrast" -->
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <rect width="120" height="120" fill="#ececec"/>
+  <polygon points="0,0 60,0 0,60" fill="#e6e6e6"/>
+  <polygon points="60,0 120,0 120,60" fill="#f1f1f1"/>
+  <polygon points="60,0 120,60 60,60" fill="#e9e9e9"/>
+  <polygon points="0,60 60,60 60,120" fill="#f0f0f0"/>
+  <polygon points="0,60 60,120 0,120" fill="#e4e4e4"/>
+  <polygon points="60,60 120,60 60,120" fill="#eeeeee"/>
+  <polygon points="120,60 120,120 60,120" fill="#e7e7e7"/>
+  <polygon points="30,30 60,60 30,90 0,60" fill="#f3f3f3" opacity="0.6"/>
+  <polygon points="90,30 120,60 90,90 60,60" fill="#e2e2e2" opacity="0.5"/>
+  <path d="M0 60 L60 0 M60 120 L120 60 M60 0 L120 60 M0 60 L60 120" stroke="#dedede" stroke-width="1" fill="none"/>
+</svg>
