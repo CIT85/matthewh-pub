@@ -245,6 +245,25 @@ figcaption {
   margin-block: 0;
 }
 
+/* Day Trips subpage: six destination cards, 1 column on mobile, then 2, then 3 */
+.trip-grid {
+  display: grid;
+  gap: 1.5rem;
+
+  @media (width > 700px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @media (width > 1000px) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+.trip-grid .card {
+  margin-block: 0;
+  padding: 1.5rem;
+}
+
 .site-footer {
   background-color: #3a3a3a;
   color: #f4f4f4;
