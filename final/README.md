@@ -92,3 +92,4 @@ My global heading rule `h1, h2` only scores (0, 0, 1), and it sets the `line-hei
 - The Visit page lists the Mission as the first thing to do in town but gives it only two sentences. The subpage is the deep dive.
 
 ** Subpages created in last assignment**
+**I updated the second hero image in the last commit**
